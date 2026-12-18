@@ -16,7 +16,7 @@ namespace RPGFramework.Battle.SharedTypes
 
         /// <summary>
         /// The transition that covers the screen as the battle starts, by its name's hash, or <c>0</c> for the router's;
-        /// how a battle gets the reference's boss transition.
+        /// how one battle, a boss's say, starts with a transition of its own.
         /// </summary>
         public ulong Transition { get; }
 
