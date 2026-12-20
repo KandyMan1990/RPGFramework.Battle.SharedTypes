@@ -39,3 +39,15 @@ The Battle package's module is a shell. It plays the victory fanfare and moves o
 carries the countdown in, and loads the arena, but it fights nothing: the enemy group, the level, escape and
 the first-strike flags aren't read, and its result is a placeholder — won after three seconds, lost if Cancel is
 pressed, or out of time if a countdown it carries runs out first.
+
+## Installation
+
+Add these lines to the `dependencies` in your project's `Packages/manifest.json`: the package's own line, and one for
+every framework package it uses, each at its release. Unity's Package Manager fetches a git package's dependencies only
+from a registry, never from their repositories, so they must be listed too. If another package's list has already added
+a line, it is the same line.
+
+```json
+"com.rpgframework.battle.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Battle.SharedTypes.git#v0.3.0",
+"com.rpgframework.core.sharedtypes": "https://github.com/KandyMan1990/RPGFramework.Core.SharedTypes.git#v0.4.0"
+```
