@@ -26,9 +26,9 @@ namespace RPGFramework.Battle.SharedTypes
         INHERIT_COUNTDOWN_TIMER = 1 << 2,
 
         /// <summary>
-        /// No items or experience are won
+        /// No experience is won; everything else is, and the victory screens show it
         /// </summary>
-        DISABLE_ITEM_AND_EXP_GAIN = 1 << 3,
+        DISABLE_EXPERIENCE = 1 << 3,
 
         /// <summary>
         /// The music playing as the battle starts plays on as its battle music. A victory fanfare still replaces it,
@@ -62,5 +62,10 @@ namespace RPGFramework.Battle.SharedTypes
         /// never from one battle's own flags
         /// </summary>
         DISABLE_GAME_OVER_ON_DEFEAT = 1 << 9,
+
+        /// <summary>
+        /// Nothing is won, and no victory screens show
+        /// </summary>
+        DISABLE_SPOILS = 1 << 10
     }
 }
