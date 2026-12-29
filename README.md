@@ -32,7 +32,7 @@ Requires Unity 6000.7 or newer and RPGFramework.Core.SharedTypes.
 - **`IBattleArenaNames`** and **`IBattleEncounterNames`**, in the editor only: every arena's and every encounter's name,
   for another module's editor to offer and check — Field's block editor and its Encounters tab find the Battle
   package's through `TypeCache`.
-- **`IDebugBattleEncounterDatabase`** and **`IDebugBattleArenaDatabase`**, only where `ENABLE_RPG_FRAMEWORK_DEBUG` is
+- **`IDebugBattleEncounterDatabase`** and **`IDebugBattleArenaNameLoader`**, only where `ENABLE_RPG_FRAMEWORK_DEBUG` is
   defined: every encounter and arena by name, for the debug room to start a battle with.
 
 - **`IBattleSpoilsNames`**, in the editor only: the kinds of points your enemies give, for another package's editor to offer
